@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Kumbh Sans;
+    font-weight: 400;
+    font-size: 18px;
+}
+*::before, *::after{
+    box-sizing: border-box;
+}
+body{
+    margin: 5rem auto;
+    display: grid;
+    place-items: center;
+    background-color: hsl(185, 75%, 39%);
+}
+.top-image{
+    background-color: hsl(185, 61%, 48%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 70vh;
+    border-radius: 0 0 100%;
+}
+.bottom-image{
+    background-color: hsl(185, 61%, 48%);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40%;
+    height: 50vh;
+    border-radius: 150% 0 0;
+}
+main{
+    text-align: center;
+    color: hsl(229, 23%, 23%);
+    border-radius: 10px;
+    background-color: hsl(225, 10%, 92%);
+    z-index: 2;
+}
+.upper{
+    background-image: url(images/bg-pattern-card.svg);
+    height: 8rem;
+    border-radius: 10px 10px 0 0;
+    /* background-size: cover; */
+}
+.image img{
+    width: 5rem;
+    border: 5px solid hsl(225, 10%, 92%);
+    border-radius: 50%;
+    margin-top: -2.5rem;
+    margin-bottom: 1.5rem;
+}
+.name-age{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    /* margin-top: 2rem; */
+}
+.name{
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.age{
+    font-size: 1.2rem;
+}
+.city,
+.age{
+    color: hsl(227, 10%, 46%);
+}
+.city{
+    margin-bottom: 2rem;
+}
+footer{
+    border-top: 1px solid hsl(227, 10%, 46%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 2rem;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.number{
+    font-weight: 700;
+    color: hsl(229, 23%, 23%);
+    font-size: 1.3rem;
+}
+.attributes{
+    font-size: 0.8rem;
+    color: hsl(227, 10%, 46%);
+}
+@media(min-width: 1024px){
+    .upper{
+        height: 5rem;
+    }
+    .image img{
+        width: 4rem;
+        margin-top: -1.8rem;
+        margin-bottom: 0;
+    }
+    main{
+        width: 15rem;
+    }
+    .name,
+    .age{
+        font-size: 1rem;
+    }
+    .city{
+        margin-bottom: 1rem;
+    }
+    .city p{
+        font-size: 0.9rem;
+    }
+    .info{
+        gap: 0.3rem;
+    }
+    .number{
+        font-size: 1rem;
+    }
+    footer{
+        padding-bottom: -1rem;
+    }
+}
